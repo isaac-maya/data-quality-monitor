@@ -168,7 +168,7 @@ def footer(repo_slug: str) -> None:
         '<div class="im-footer">'
         '<div class="im-name">Isaac Maya <span>· QA · Agentic AI · Data Quality</span></div>'
         '<div class="im-links">'
-        '<a href="mailto:theisaacmaya@icloud.com">📧 Email</a>'
+        '<a href="mailto:theisaacmaya@gmail.com">📧 Email</a>'
         '<a href="https://linkedin.com/in/isaac-maya" target="_blank">💼 LinkedIn</a>'
         f'<a href="https://github.com/isaac-maya/{repo_slug}" target="_blank">🔗 Source</a>'
         '<a href="https://isaac-maya.github.io/essays/" target="_blank">📝 Essays</a>'

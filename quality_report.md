@@ -1,6 +1,6 @@
 # Data Quality Report
 
-Run date: 2026-05-16
+Run date: 2026-12-15
 
 ## Sendable Summary
 
@@ -11,7 +11,7 @@ This sample shows how a lightweight monitor can surface reporting risk and trans
 Status: Needs review before executive or client-facing reporting.
 
 - Rows scanned: 25
-- Findings: 7 (4 high, 3 medium)
+- Findings: 6 (4 high, 2 medium)
 - Impacted records: 6
 
 ## Business Readout
@@ -27,7 +27,6 @@ The monitor found issues that could distort totals, trend commentary, or trust i
 | High | Validity | 1011 | order_amount | Amount is -45.00. | Exclude from totals until transaction state is resolved. |
 | High | Completeness | 1019 | customer_id | Required value is blank. | Enrich from source before publishing. |
 | Medium | Lineage | 1020 | source_system | Unexpected source 'legacy'. | Confirm source approval and ownership. |
-| Medium | Timeliness | 1024 | transaction_date | Date 2026-05-25 is after run date. | Check date parsing, timezone, or accidental future entry. |
 | High | Uniqueness | 1024 | record_id | Duplicate primary key found. | Confirm correction vs duplicate and deduplicate. |
 
 ## Controls Demonstrated

@@ -1,45 +1,30 @@
 # Data Quality Monitor
 
-🌐 **Live demo:** _coming soon — deploys to Hugging Face Spaces in Wave 2 rollout_
-
-This compact artifact shows how I approach trustworthy analytics pipelines: define clear checks, surface anomalies, and translate findings into business-readable action.
-
-## Contents
-
-- `app.py`: Streamlit app — drag-drop any CSV, get a six-dimension data quality verdict in 3 seconds.
-- `data_quality_checks.py`: local checker with six rules (Completeness, Uniqueness, Validity, Anomaly, Lineage, Timeliness).
-- `sample_dataset.csv`: synthetic operational records with realistic defects.
-- `quality_report.md`: generated stakeholder report from the CLI runner.
-- `requirements.txt`: Streamlit + pandas + plotly.
+A small data-quality checker and Streamlit viewer. It runs six checks on a CSV, surfaces findings, and writes a business-readable report with recommended actions.
 
 ## Run
 
-**Interactive (Streamlit):**
 ```bash
 pip install -r requirements.txt
-streamlit run app.py
+python3 data_quality_checks.py   # regenerates quality_report.md
+streamlit run app.py             # optional interactive view
 ```
 
-**CLI report:**
-```bash
-python3 data_quality_checks.py
-```
+## What it checks
 
-## What It Demonstrates In 30 Seconds
+Six dimensions: completeness, uniqueness, validity, anomaly, lineage and timeliness. The bundled `sample_dataset.csv` contains synthetic defects so the report has real findings to classify.
 
-- Simple rules can still produce useful anomaly and remediation output.
-- The report is written for stakeholders, not only for engineers.
-- The value is in trust and usability, not in pretending six checks are a full governance program.
+## Files
 
-## Company Hooks
+- `data_quality_checks.py`: checker and report generator.
+- `app.py`: optional Streamlit view.
+- `sample_dataset.csv`: synthetic sample data.
+- `quality_report.md`: generated report.
 
-| Target | Hook |
-| --- | --- |
-| Compass Group Canada | Operational reporting trust, anomaly visibility, and business-readable remediation. |
-| BDO Data Quality | Rule design, exception evidence, lineage checks, and audit-friendly action language. |
-| CGI data roles | Data validation, governance-minded delivery, client-readable reporting, and pipeline reliability. |
-| EA analytics support | Dashboard readiness, anomaly triage, and quality gates for decision-making data. |
+## Limits
 
-## Outreach Hook
+Six simple rules are a starting point, not a governance program. The sample data is synthetic.
 
-I built a small data-quality monitor that surfaces anomalies and translates them into business-readable actions. I wanted the artifact to show trust and usability, not just rule-writing.
+## License
+
+MIT. See `LICENSE`.

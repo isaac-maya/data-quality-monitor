@@ -178,18 +178,3 @@ dimensions are a universal frame you can apply to any dataset.
 )
 
 # ---------- Hiring takeaway ----------
-section("What this proves about me")
-st.markdown(
-    """
-**For Data Quality Engineer roles:** I treat DQ as a release decision, not a metric. The verdict banner
-*decides*, the donut *summarizes*, and the findings table *explains*. That order matters.
-
-**For Analytics Engineer roles:** I write remediation in the voice of the person who has to do the fix.
-"Confirm correction vs duplicate" is a deliverable. "Duplicate key detected" is an alarm.
-
-**For QA Lead roles:** I make threshold logic visible — anomaly detection is `median × 8`, not a magic
-number. A scanner you can argue with is a scanner you can trust.
-"""
-)
-
-footer("data-quality-monitor")
